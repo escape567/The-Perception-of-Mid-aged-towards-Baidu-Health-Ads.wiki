@@ -23,4 +23,5 @@ Full papers: High quality, original research of relevance to CHIIR may be submit
 1.删掉了原有的非关键结论：结构化访谈、time to first click和第一次点击是否广告的交互，后面如果有空可以再加上。<br>
 2-4. 吕妍尚未改完intro 和 review，因为这两部分篇幅上弹性较大且重要性相对小，所以我觉得可以先确定results，所以文档不包含前两部分<br>
 5-7. 已修改<br>
-8. 其余修改点在文档的批注中回复<br>
+8.新增4个被试<br>
+9.其余修改点在文档的批注中回复<br>
